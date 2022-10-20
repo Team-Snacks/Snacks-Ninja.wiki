@@ -1,8 +1,97 @@
 # 닌자 프로젝트
 
 ## 1. 기능 명세
+### 목표 기능
 
+1. 로그인.
+2. 마우스로 위젯 크기 조절.
+3. 로그인 시 기존 위젯 크기 설정이 그대로 적용.
+
+### 프론트엔드 할 일
+
+1. 회원가입, 로그인, 로그아웃
+2. 위젯 생성
+3. 위젯 크기 조절
+4. 위젯 설정 데이터 받아서 화면에 표현.
+
+### 백엔드 할 일
+
+1. 회원가입, 로그인, 로그아웃
+2. 프로트로부터 위젯 설정 정보 받아서 DB에 저장.
+3. 프론트로에게 위젯 설정 정보 전달.
 ## 2. API 명세
+
+### 로그인 GET /user/login
+```javascript
+{
+	email: "exam@gmail.com",
+	password: "1234"
+}
+```
+```javascript
+{
+	status: 200,
+	log: "OK"
+}
+```
+### 회원가입 POST /user
+
+```javascript
+{
+	email: "exam@gmail.com",
+	password: "1234"
+}
+```
+
+```javascript
+{
+	status: 200,
+	log: "OK"
+}
+```
+
+### 위젯 정보 요청 GET /user/{email}/widget/
+```javascript
+{
+	data: [
+		widget1 : {
+			leftTopX: 0,
+			leftTopY: 0,
+			rightBottomX: 2,
+			rightBottomY: 2,
+		},
+		widget2 : {
+			leftTopX: 0,
+			leftTopY: 0,
+			rightBottomX: 2,
+			rightBottomY: 2,
+		},
+		...
+	]
+}
+```
+### 위젯 정보 서버에 보내기 PATCH /user/{email}/widget
+
+```javascript
+{
+	email: "exam@gmail.com",
+	widget: {
+		widget1 : {
+			leftTopX: 0,
+			leftTopY: 0,
+			rightBottomX: 2,
+			rightBottomY: 2,
+		},
+	}
+}
+```
+
+```javascript
+{
+	status: 200,
+	log: "OK"
+}
+```
 
 ## 3. ERD
 [ERD Cloud](https://www.erdcloud.com/d/RZR5mecJkXTbhR2oM)
