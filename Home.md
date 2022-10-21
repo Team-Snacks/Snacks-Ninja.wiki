@@ -53,37 +53,37 @@
 ### 위젯 정보 요청 GET /user/{email}/widget/
 ```json
 {
-	"data": [
-		    {
-                        "name" : "widget1",
-			"x": 0,
-			"y": 0,
-			"w": 2,
-			"h": 2
-		    },
-		    {
-                        "name" : "widget2",
-			"x": 0,
-			"y": 0,
-			"w": 2,
-			"h": 2
-		    }
-               ]
+  "data": [
+    {
+      "name": "widget1",
+      "x": 0,
+      "y": 0,
+      "w": 2,
+      "h": 2
+    },
+    {
+      "name": "widget2",
+      "x": 0,
+      "y": 0,
+      "w": 2,
+      "h": 2
+    }
+  ]
 }
 ```
 ### 위젯 정보 서버에 보내기 PATCH /user/{email}/widget
 
 ```json
 {
-	"widget": [
-		     {
-                        "name" : "widget2",
-			"x": 0,
-			"y": 0,
-			"w": 2,
-			"h": 2
-		     }
-	         ]
+  "widget": [
+    {
+      "name": "widget2",
+      "x": 0,
+      "y": 0,
+      "w": 2,
+      "h": 2
+    }
+  ]
 }
 ```
 
