@@ -22,49 +22,49 @@
 ## 2. API 명세
 
 ### 로그인 POST /user/login
-```javascript
+```json
 {
-	email: "exam@gmail.com",
-	password: "1234"
+	"email": "exam@gmail.com",
+	"password": "1234"
 }
 ```
-```javascript
+```json
 {
-	status: 200,
-	log: "OK"
+	"status": 200,
+	"log": "OK"
 }
 ```
 ### 회원가입 POST /user
 
-```javascript
+```json
 {
-	email: "exam@gmail.com",
-	password: "1234"
+	"email": "exam@gmail.com",
+	"password": "1234"
 }
 ```
 
-```javascript
+```json
 {
-	status: 200,
-	log: "OK"
+	"status": 200,
+	"log": "OK"
 }
 ```
 
 ### 위젯 정보 요청 GET /user/{email}/widget/
-```javascript
+```json
 {
-	data: [
-		widget1 : {
-			leftTopX: 0,
-			leftTopY: 0,
-			rightBottomX: 2,
-			rightBottomY: 2,
+	"data": [
+		"widget1" : {
+			"leftTopX": 0,
+			"leftTopY": 0,
+			"rightBottomX": 2,
+			"rightBottomY": 2,
 		},
-		widget2 : {
-			leftTopX: 0,
-			leftTopY: 0,
-			rightBottomX: 2,
-			rightBottomY: 2,
+		"widget2" : {
+			"leftTopX": 0,
+			"leftTopY": 0,
+			"rightBottomX": 2,
+			"rightBottomY": 2,
 		},
 		...
 	]
@@ -72,24 +72,23 @@
 ```
 ### 위젯 정보 서버에 보내기 PATCH /user/{email}/widget
 
-```javascript
+```json
 {
-	email: "exam@gmail.com",
-	widget: {
-		widget1 : {
-			leftTopX: 0,
-			leftTopY: 0,
-			rightBottomX: 2,
-			rightBottomY: 2,
+	"widget": {
+		"widget1" : {
+			"leftTopX": 0,
+			"leftTopY": 0,
+			"rightBottomX": 2,
+			"rightBottomY": 2,
 		},
 	}
 }
 ```
 
-```javascript
+```json
 {
-	status: 200,
-	log: "OK"
+	"status": 200,
+	"log": "OK"
 }
 ```
 
