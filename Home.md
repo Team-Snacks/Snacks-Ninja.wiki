@@ -21,7 +21,7 @@
 3. 프론트로에게 위젯 설정 정보 전달.
 ## 2. API 명세
 
-### 로그인 GET /user/login
+### 로그인 POST /user/login
 ```javascript
 {
 	email: "exam@gmail.com",
