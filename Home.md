@@ -54,34 +54,36 @@
 ```json
 {
 	"data": [
-		"widget1" : {
+		    {
+                        "widgetName" : "widget1",
 			"leftTopX": 0,
 			"leftTopY": 0,
 			"rightBottomX": 2,
-			"rightBottomY": 2,
-		},
-		"widget2" : {
+			"rightBottomY": 2
+		    },
+		    {
+                        "widgetName" : "widget2",
 			"leftTopX": 0,
 			"leftTopY": 0,
 			"rightBottomX": 2,
-			"rightBottomY": 2,
-		},
-		...
-	]
+			"rightBottomY": 2
+		    }
+	       ]
 }
 ```
 ### 위젯 정보 서버에 보내기 PATCH /user/{email}/widget
 
 ```json
 {
-	"widget": {
-		"widget1" : {
+	"widget": [
+		     {
+                        "widgetName" : "widget2",
 			"leftTopX": 0,
 			"leftTopY": 0,
 			"rightBottomX": 2,
-			"rightBottomY": 2,
-		},
-	}
+			"rightBottomY": 2
+		     }
+	         ]
 }
 ```
 
