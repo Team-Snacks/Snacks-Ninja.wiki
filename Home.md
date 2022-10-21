@@ -53,22 +53,20 @@
 ### 위젯 정보 요청 GET /user/{email}/widget/
 ```json
 {
-	"data": [
-		    {
-                        "widgetName" : "widget1",
+	"data": {
+		"widget1": {
 			"leftTopX": 0,
 			"leftTopY": 0,
 			"rightBottomX": 2,
 			"rightBottomY": 2
-		    },
-		    {
-                        "widgetName" : "widget2",
+		},
+		"widget2" : {
 			"leftTopX": 0,
 			"leftTopY": 0,
 			"rightBottomX": 2,
 			"rightBottomY": 2
-		    }
-	       ]
+		}
+    }
 }
 ```
 ### 위젯 정보 서버에 보내기 PATCH /user/{email}/widget
