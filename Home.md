@@ -76,8 +76,14 @@
 ### 위젯 정보 서버에 보내기 PATCH /user/{email}/widgets
 
 ```json
-{
-  "widget": [
+[
+    {
+      "name": "widget1",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+    },
     {
       "name": "widget2",
       "x": 0,
@@ -85,8 +91,7 @@
       "w": 2,
       "h": 2
     }
-  ]
-}
+]
 ```
 
 ```json
