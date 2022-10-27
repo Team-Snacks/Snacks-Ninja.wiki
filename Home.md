@@ -34,7 +34,7 @@
 	"log": "OK"
 }
 ```
-### 회원가입 POST /user
+### 회원가입 POST /user/signup
 
 ```json
 {
@@ -50,28 +50,30 @@
 }
 ```
 
-### 위젯 정보 요청 GET /user/{email}/widget/
+### 위젯 정보 요청 GET /user/{email}/widgets
 ```json
 {
-  "data": [
-    {
-      "name": "widget1",
-      "x": 0,
-      "y": 0,
-      "w": 2,
-      "h": 2
-    },
-    {
-      "name": "widget2",
-      "x": 0,
-      "y": 0,
-      "w": 2,
-      "h": 2
-    }
-  ]
+        "status": 200,
+	"log": "OK",
+        "datalist": [
+        {
+             "name": "widget1",
+             "x": 0,
+             "y": 0,
+             "w": 2,
+             "h": 2
+        },
+        {
+             "name": "widget2",
+             "x": 0,
+             "y": 0,
+             "w": 2,
+             "h": 2
+        }
+      ]
 }
 ```
-### 위젯 정보 서버에 보내기 PATCH /user/{email}/widget
+### 위젯 정보 서버에 보내기 PATCH /user/{email}/widgets
 
 ```json
 {
