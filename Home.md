@@ -126,7 +126,7 @@
 ### POST /market 마켓에 위젯 추가하기.
 ```json
 { 
-	"name": “widget1”
+	"name": "widget1"
 }
 ```
 ## 3. ERD
