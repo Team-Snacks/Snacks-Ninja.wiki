@@ -113,7 +113,7 @@
 ]
 ```
 ### GET /market 마켓의 위젯 목록 받아오기
-
+```json
 [
 	{ 
 		"name": "widget1"
@@ -122,9 +122,9 @@
 		"name": "widget2"
 	} 
 ]
-
-### POST /market 마켓에 위젯 추가하기.
 ```
+### POST /market 마켓에 위젯 추가하기.
+```json
 { 
 	"name": “widget1”
 }
