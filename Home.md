@@ -112,6 +112,22 @@
     }
 ]
 ```
+### GET /market 마켓의 위젯 목록 받아오기
 
+[
+	{ 
+		"name": "widget1"
+	},
+	{
+		"name": "widget2"
+	} 
+]
+
+### POST /market 마켓에 위젯 추가하기.
+```
+{ 
+	"name": “widget1”
+}
+```
 ## 3. ERD
 [ERD Cloud](https://www.erdcloud.com/d/RZR5mecJkXTbhR2oM)
