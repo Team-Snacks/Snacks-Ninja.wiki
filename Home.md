@@ -100,6 +100,18 @@
 	"log": "OK"
 }
 ```
+### 위젯 추가 POST /user/widgets
+
+```json
+[
+    {
+        "name" : "new1"
+    },
+    {
+        "name" : "new2"
+    }
+]
+```
 
 ## 3. ERD
 [ERD Cloud](https://www.erdcloud.com/d/RZR5mecJkXTbhR2oM)
